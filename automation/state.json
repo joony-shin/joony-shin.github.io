@@ -1652,14 +1652,17 @@
         "117743112780291150",
         "117743137110228804",
         "117743140535422555",
-        "117743144889210074"
+        "117743144889210074",
+        "117746341996913644",
+        "117746419851110130",
+        "117746495643766092"
       ],
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "day_count": 0
     },
     "krugman": {
       "published_breaking_ids": [],
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "day_count": 0
     },
     "reich": {
@@ -1949,7 +1952,7 @@
         "3mu6izan6pc2f",
         "3mv27iufcos2w"
       ],
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "day_count": 0
     },
     "scanlon": {
@@ -1973,7 +1976,7 @@
         "3n3wgwney722h",
         "3n3zj4hcbfc2s"
       ],
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "day_count": 0
     },
     "fed": {
@@ -2141,9 +2144,10 @@
         "3n3d4i6cmwc27",
         "3n3kdxrjnr22g",
         "3n3kqfqoves2g",
-        "3n3upuuryec2m"
+        "3n3upuuryec2m",
+        "3n43qnkuiss2h"
       ],
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "day_count": 0
     },
     "ecb": {
@@ -2474,9 +2478,10 @@
         "3n3oqg2hrmc23",
         "3n3qzenxn722f",
         "3n3teaibc622p",
-        "3n3tt73mzpk25"
+        "3n3tt73mzpk25",
+        "3n43onsw2ns2j"
       ],
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "day_count": 0
     },
     "lagarde": {
@@ -2547,22 +2552,22 @@
         "3n3aaetysdk2f",
         "3n3roou54vk2c"
       ],
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "day_count": 0
     },
     "schnabel": {
       "published_breaking_ids": [],
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "day_count": 0
     },
     "aoc": {
       "published_breaking_ids": [],
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "day_count": 0
     },
     "sanders": {
       "published_breaking_ids": [],
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "day_count": 0
     },
     "newsom": {
@@ -2961,9 +2966,10 @@
         "3n3uuoabkxk2q",
         "3n3v37qrp322c",
         "3n3wxu277gk2h",
-        "3n3zc7zo3gc22"
+        "3n3zc7zo3gc22",
+        "3n43yu4didc2o"
       ],
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "day_count": 0
     },
     "furman": {
@@ -3059,9 +3065,10 @@
         "3n3kttpkof72a",
         "3n3ur44motg2r",
         "3n3yzcvlowy2b",
-        "3n3zvby7lia2f"
+        "3n3zvby7lia2f",
+        "3n44hdxfjoy2u"
       ],
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "day_count": 0
     },
     "ritholtz": {
@@ -3075,7 +3082,7 @@
         "3mtmcri4d322w",
         "3mu5st2agoc2y"
       ],
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "day_count": 0
     },
     "fed_fomc": {
@@ -3086,7 +3093,7 @@
         "81f2cdfcf9301c1b",
         "f6997a0aae77945b"
       ],
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "day_count": 0
     }
   }
