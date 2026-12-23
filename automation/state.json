@@ -1664,14 +1664,15 @@
         "117830175303891571",
         "117830967571222140",
         "117831150056298432",
-        "117833490386272386"
+        "117833490386272386",
+        "117836079496892874"
       ],
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "day_count": 0
     },
     "krugman": {
       "published_breaking_ids": [],
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "day_count": 0
     },
     "reich": {
@@ -1961,7 +1962,7 @@
         "3mu6izan6pc2f",
         "3mv27iufcos2w"
       ],
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "day_count": 0
     },
     "scanlon": {
@@ -1989,7 +1990,7 @@
         "3n54oqaasvk2o",
         "3n5b7gm64vc2p"
       ],
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "day_count": 0
     },
     "fed": {
@@ -2171,7 +2172,7 @@
         "3n56wkedevc2u",
         "3n57gz2hwik2t"
       ],
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "day_count": 0
     },
     "ecb": {
@@ -2518,7 +2519,7 @@
         "3n56mb4lke224",
         "3n5aovhx63226"
       ],
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "day_count": 0
     },
     "lagarde": {
@@ -2589,22 +2590,22 @@
         "3n3aaetysdk2f",
         "3n3roou54vk2c"
       ],
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "day_count": 0
     },
     "schnabel": {
       "published_breaking_ids": [],
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "day_count": 0
     },
     "aoc": {
       "published_breaking_ids": [],
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "day_count": 0
     },
     "sanders": {
       "published_breaking_ids": [],
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "day_count": 0
     },
     "newsom": {
@@ -3034,7 +3035,7 @@
         "3n5bslsps2k23",
         "3n5bxfrc2nk2b"
       ],
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "day_count": 0
     },
     "furman": {
@@ -3148,7 +3149,7 @@
         "3n4xwzqxbxj2d",
         "3n57ldgf7ss2a"
       ],
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "day_count": 0
     },
     "ritholtz": {
@@ -3162,7 +3163,7 @@
         "3mtmcri4d322w",
         "3mu5st2agoc2y"
       ],
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "day_count": 0
     },
     "fed_fomc": {
@@ -3174,7 +3175,7 @@
         "81f2cdfcf9301c1b",
         "f6997a0aae77945b"
       ],
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "day_count": 0
     }
   }
